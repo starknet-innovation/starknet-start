@@ -1,8 +1,16 @@
 # Change Log - @starknetfoundation/starknet-start-create-starknet
 
-<!-- This log was last generated on Thu, 17 Dec 2026 16:45:07 GMT and should not be manually modified. -->
+<!-- This log was last generated on Thu, 17 Dec 2026 17:10:36 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 10.1.11
+
+Thu, 17 Dec 2026 17:10:36 GMT
+
+### Patches
+
+- Rebuild create-starknet after the release version bump so the CLI reports the published package version. (6303520+adrienlacombe@users.noreply.github.com)
 
 ## 10.1.10
 

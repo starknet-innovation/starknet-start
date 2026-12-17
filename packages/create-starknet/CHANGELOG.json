@@ -2,6 +2,21 @@
   "name": "@starknetfoundation/starknet-start-create-starknet",
   "entries": [
     {
+      "date": "Thu, 17 Dec 2026 17:10:36 GMT",
+      "version": "10.1.11",
+      "tag": "@starknetfoundation/starknet-start-create-starknet_v10.1.11",
+      "comments": {
+        "patch": [
+          {
+            "author": "6303520+adrienlacombe@users.noreply.github.com",
+            "package": "@starknetfoundation/starknet-start-create-starknet",
+            "commit": "ee8338dcb428e21787062d8236f50eef6b7f6138",
+            "comment": "Rebuild create-starknet after the release version bump so the CLI reports the published package version."
+          }
+        ]
+      }
+    },
+    {
       "date": "Thu, 17 Dec 2026 16:45:07 GMT",
       "version": "10.1.10",
       "tag": "@starknetfoundation/starknet-start-create-starknet_v10.1.10",
