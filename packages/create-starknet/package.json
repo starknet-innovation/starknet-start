@@ -27,6 +27,7 @@
   "scripts": {
     "build": "tsup",
     "clean": "rimraf dist",
+    "prepack": "pnpm run build",
     "start": "pnpm run build && node dist/index.js",
     "test": "vitest",
     "test:ci": "vitest run",
