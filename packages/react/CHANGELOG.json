@@ -2,6 +2,21 @@
   "name": "@starknetfoundation/starknet-start-react",
   "entries": [
     {
+      "date": "Thu, 17 Dec 2026 16:45:07 GMT",
+      "version": "2.0.3",
+      "tag": "@starknetfoundation/starknet-start-react_v2.0.3",
+      "comments": {
+        "none": [
+          {
+            "author": "6303520+adrienlacombe@users.noreply.github.com",
+            "package": "@starknetfoundation/starknet-start-react",
+            "commit": "0a8aefc679439d6c35a554876bc385eef756faf6",
+            "comment": "Bump the Vite dev dependency from 7.3.7 to 7.3.8."
+          }
+        ]
+      }
+    },
+    {
       "date": "Tue, 17 Nov 2026 06:35:04 GMT",
       "version": "2.0.3",
       "tag": "@starknetfoundation/starknet-start-react_v2.0.3",

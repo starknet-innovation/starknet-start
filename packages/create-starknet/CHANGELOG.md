@@ -1,8 +1,16 @@
 # Change Log - @starknetfoundation/starknet-start-create-starknet
 
-<!-- This log was last generated on Tue, 17 Nov 2026 06:35:04 GMT and should not be manually modified. -->
+<!-- This log was last generated on Thu, 17 Dec 2026 16:45:07 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 10.1.10
+
+Thu, 17 Dec 2026 16:45:07 GMT
+
+### Patches
+
+- Bump cross-spawn to ^7.1.0. (6303520+adrienlacombe@users.noreply.github.com)
 
 ## 10.1.9
 
